@@ -5807,10 +5807,6 @@
 		(uuid "7d200ad9-b5fc-4db1-b616-68cfe119b143")
 	)
 	(no_connect
-		(at 361.95 344.17)
-		(uuid "88653060-afef-431e-9855-4489e8d67c3d")
-	)
-	(no_connect
 		(at 361.95 275.59)
 		(uuid "8cce3c3b-4a10-4ead-87cb-1776141a1884")
 	)
@@ -7451,6 +7447,16 @@
 			(type default)
 		)
 		(uuid "5b7b53d8-957a-445a-b8de-c302f12086f2")
+	)
+	(wire
+		(pts
+			(xy 361.95 344.17) (xy 365.76 344.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c090edb-c729-4ac9-bfe6-96d890ff4f37")
 	)
 	(bus
 		(pts
@@ -18595,6 +18601,28 @@
 		(uuid "086b7804-60e1-43de-af2b-e844d94171c3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 381.8912 318.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "12V Power Good"
+		(shape output)
+		(at 365.76 344.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b65fc6e-ade1-4d2a-8451-451747c2bcb0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 384.5293 344.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)

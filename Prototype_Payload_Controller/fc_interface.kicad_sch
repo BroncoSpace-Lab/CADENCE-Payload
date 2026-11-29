@@ -3311,7 +3311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7cae412e-ceb0-4007-aa3d-b7127c479964")
-		(property "Reference" "J13"
+		(property "Reference" "J9"
 			(at 163.83 86.36 0)
 			(effects
 				(font
@@ -3369,7 +3369,7 @@
 		(instances
 			(project ""
 				(path "/866a965d-c307-40b7-9977-69e77fc0dc82/7acf6d3b-d272-4af5-ad05-5ed10a438eac"
-					(reference "J13")
+					(reference "J9")
 					(unit 1)
 				)
 			)

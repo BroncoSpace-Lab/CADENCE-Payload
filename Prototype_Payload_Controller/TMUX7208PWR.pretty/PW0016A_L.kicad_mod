@@ -2159,18 +2159,6 @@
 		(layer "F.Fab")
 		(uuid "9eb2daea-688e-4a77-8e07-ba1b7d35c8c6")
 	)
-	(fp_text user "TMUX7208PWR"
-		(at 0 -3.937 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "6e7be812-f6c0-4a3d-8f36-fa04dcf30eec")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(unlocked yes)
