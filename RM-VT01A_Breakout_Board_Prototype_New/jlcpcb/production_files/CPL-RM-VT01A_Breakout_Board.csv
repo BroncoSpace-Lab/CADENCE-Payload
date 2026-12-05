@@ -1,0 +1,8 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,10uF,C_0603_1608Metric,129.3368,-74.3712,-90.0,top
+EN,TestPoint,TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,144.018,-66.294,0.0,top
+GND,TestPoint,TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,134.62,-66.294,0.0,top
+R1,TestPoint,TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,148.717,-66.294,0.0,top
+R2,TestPoint,TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,139.319,-66.294,0.0,top
+U1,~,RM-VT01-A,141.3256,-84.761,0.0,top
+VDD,TestPoint,TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,129.921,-66.294,0.0,top

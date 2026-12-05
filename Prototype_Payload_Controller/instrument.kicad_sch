@@ -6473,6 +6473,16 @@
 		)
 		(uuid "2365e193-f3fa-43f1-b6bd-a0df6cc2a154")
 	)
+	(label "RADFET_OUT4"
+		(at 118.11 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2509cd91-27a4-46eb-b271-483b63a10d70")
+	)
 	(label "RADFET_OUT0"
 		(at 118.11 96.52 180)
 		(effects
@@ -6669,16 +6679,6 @@
 		)
 		(uuid "89c59252-422c-4b13-88e6-fba5d701c4a6")
 	)
-	(label "RADFET_OUT1"
-		(at 118.11 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "91196e3d-de31-4e43-af73-903f7c528c80")
-	)
 	(label "RADFET_OUT0"
 		(at 74.93 109.22 180)
 		(effects
@@ -6726,6 +6726,16 @@
 			(justify right bottom)
 		)
 		(uuid "9d26965f-fcbb-4c6b-84ef-68df4d77540b")
+	)
+	(label "RADFET_OUT1"
+		(at 118.11 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9eab033e-fa8e-46d0-8d20-df1c6c345de0")
 	)
 	(label "CTRL_R1_3"
 		(at 187.96 110.49 0)
@@ -6914,16 +6924,6 @@
 			(justify right bottom)
 		)
 		(uuid "d5623a17-dd08-4358-86b5-9dcf0017e97a")
-	)
-	(label "RADFET_OUT4"
-		(at 118.11 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d8132fae-23bc-495e-a7b4-af8b24cc5e74")
 	)
 	(label "RADFET_OUT3"
 		(at 118.11 99.06 180)

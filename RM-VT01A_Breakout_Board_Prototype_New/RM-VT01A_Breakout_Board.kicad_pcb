@@ -305,6 +305,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C5272796"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bc211b12-5a93-4be1-97f2-830c9595efd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(sheetname "/")
 		(sheetfile "RM-VT01A_Breakout_Board.kicad_sch")
@@ -570,6 +582,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C96446"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1da1c5b1-a58f-468c-97a9-1ad2e7d71f19")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/68ebcda2-cd6b-4e76-a7d4-f0b8c1819399")
 		(sheetname "/")
@@ -764,6 +788,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d4363760-ebc4-47a6-8282-c4b6238aa7dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C5272796"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b9e1d4fb-ebce-4d51-b139-aa215732a364")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1031,6 +1067,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "50f3a7bc-b339-43a1-9f05-d66e76001fd7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C5272796"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1682ab8c-49a7-4eba-b752-c5837827247a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1638,6 +1686,18 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "875efedd-4c9a-4947-82c2-a3585bf28085")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "DSUB*Pins*")
 		(path "/4abdfde5-bb15-47bf-bb08-ce8180bbb668")
 		(sheetname "/")
@@ -2125,6 +2185,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C5272796"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9e6f67d7-86ba-4c1c-aa71-7451736390ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(sheetname "/")
 		(sheetfile "RM-VT01A_Breakout_Board.kicad_sch")
@@ -2284,6 +2356,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a72226a7-9c12-418f-8ee2-d789e7326349")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C5272796"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0bc0655c-5386-44b5-a129-2408fb4f7d04")
 			(effects
 				(font
 					(size 1.27 1.27)

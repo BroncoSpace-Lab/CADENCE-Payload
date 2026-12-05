@@ -1,3 +1,10 @@
 Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
 C1,10uF,C_0603_1608Metric,129.3368,-74.3712,-90.0,top
+EN,TestPoint,TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,145.429,-66.294,0.0,top
+GND,TestPoint,TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,135.429,-66.294,0.0,top
 J1,Conn_Coaxial,SMA_Amphenol_132291_Vertical,125.8824,-90.17,0.0,top
+J2,Conn_01x06,PinHeader_2x03_P2.00mm_Vertical,127.0668,-80.391,-90.0,top
+R1,TestPoint,TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,150.429,-66.294,0.0,top
+R2,TestPoint,TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,140.429,-66.294,0.0,top
+U1,~,RM-VT01-A,141.3256,-84.761,0.0,top
+VDD,TestPoint,TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,130.429,-66.294,0.0,top

@@ -1,0 +1,4 @@
+Comment,Designator,Footprint,LCSC,Quantity
+10uF,C1,C_0603_1608Metric,C96446,1
+TestPoint,"EN,GND,R1,R2,VDD",TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,C5272796,5
+~,U1,RM-VT01-A,,1

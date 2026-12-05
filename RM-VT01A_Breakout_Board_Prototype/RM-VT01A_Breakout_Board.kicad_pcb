@@ -202,10 +202,22 @@
 				)
 			)
 		)
+		(property "LCSC" "C5272796"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3d73ea5a-a694-4c98-8ddd-4f1570536b86")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(sheetname "/")
 		(sheetfile "RM-VT01A_Breakout_Board.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole)
 		(fp_circle
 			(center 0 0)
 			(end 1.7 0)
@@ -368,7 +380,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3172376"
+		(property "LCSC" "C588477"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -860,10 +872,22 @@
 				)
 			)
 		)
+		(property "LCSC" "C5272796"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e11008b6-8c8a-4ab4-895f-1fb6ba17d815")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(sheetname "/")
 		(sheetfile "RM-VT01A_Breakout_Board.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole)
 		(fp_circle
 			(center 0 0)
 			(end 1.7 0)
@@ -1228,10 +1252,22 @@
 				)
 			)
 		)
+		(property "LCSC" "C5272796"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d4c959f3-1b9e-407c-9dd3-769abded6132")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(sheetname "/")
 		(sheetfile "RM-VT01A_Breakout_Board.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole)
 		(fp_circle
 			(center 0 0)
 			(end 1.7 0)
@@ -1495,10 +1531,22 @@
 				)
 			)
 		)
+		(property "LCSC" "C5272796"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "48024c38-4d11-4031-915b-a9adf8231038")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(sheetname "/")
 		(sheetfile "RM-VT01A_Breakout_Board.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole)
 		(fp_circle
 			(center 0 0)
 			(end 1.7 0)
@@ -1664,7 +1712,7 @@
 		(path "/f74afba0-9ab8-46fa-a37e-5cba48f2b160")
 		(sheetname "/")
 		(sheetfile "RM-VT01A_Breakout_Board.kicad_sch")
-		(attr smd exclude_from_pos_files exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -6.75 -12)
 			(end -4.75 -14)
@@ -1995,10 +2043,22 @@
 				)
 			)
 		)
+		(property "LCSC" "C5272796"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3ea39bf0-044c-4670-b0c6-d6b0ea3ef070")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(sheetname "/")
 		(sheetfile "RM-VT01A_Breakout_Board.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole)
 		(fp_circle
 			(center 0 0)
 			(end 1.7 0)
@@ -2260,11 +2320,23 @@
 				)
 			)
 		)
+		(property "LCSC" "C530981"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "882fdfc4-c75e-4898-9f85-b4ab4e6ef1b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/45033cc2-ed1d-46a7-8d94-76a9c3e18aad")
 		(sheetname "/")
 		(sheetfile "RM-VT01A_Breakout_Board.kicad_sch")
-		(attr through_hole exclude_from_pos_files exclude_from_bom)
+		(attr through_hole)
 		(fp_line
 			(start -2.1 3.6)
 			(end 6.1 3.6)

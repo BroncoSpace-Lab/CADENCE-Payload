@@ -1,3 +1,6 @@
 Comment,Designator,Footprint,LCSC,Quantity
 10uF,C1,C_0603_1608Metric,C1691,1
-Conn_Coaxial,J1,SMA_Amphenol_132291_Vertical,C3172376,1
+Conn_01x06,J2,PinHeader_2x03_P2.00mm_Vertical,C530981,1
+Conn_Coaxial,J1,SMA_Amphenol_132291_Vertical,C588477,1
+TestPoint,"EN,GND,R1,R2,VDD",TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded,C5272796,5
+~,U1,RM-VT01-A,,1
