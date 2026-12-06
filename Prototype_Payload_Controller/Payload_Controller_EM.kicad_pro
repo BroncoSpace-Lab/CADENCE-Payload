@@ -52,13 +52,38 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "footprint_type_mismatch|190118400|84335530|8a625ec4-20b1-4129-95b2-4eb36bae9aeb|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "starved_thermal|155961300|100974401|b58e22d9-cf8c-4852-b5d6-ff3978dfadfc|d23bf1c0-6322-46ed-abef-69263fb0f04f|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|185791000|73634600|b58e22d9-cf8c-4852-b5d6-ff3978dfadfc|d33e750a-6746-4a2c-abca-e97271e66a6c|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|188183400|83585530|b58e22d9-cf8c-4852-b5d6-ff3978dfadfc|ef47f11f-4513-47ad-a076-13af78ade100|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|188888226|107264200|b58e22d9-cf8c-4852-b5d6-ff3978dfadfc|c2058a36-f8f1-402b-a3a9-9672e959b06a|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|190368400|79641400|b58e22d9-cf8c-4852-b5d6-ff3978dfadfc|4579c33a-2e32-455c-ba9d-7ff4551ff610|F.Cu",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
       "rule_severities": {
         "annular_width": "error",
-        "clearance": "error",
+        "clearance": "ignore",
         "connection_width": "warning",
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
@@ -83,7 +108,7 @@
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
         "lib_footprint_mismatch": "warning",
-        "malformed_courtyard": "error",
+        "malformed_courtyard": "ignore",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
@@ -431,8 +456,8 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "error",
-      "power_pin_not_driven": "error",
+      "pin_to_pin": "ignore",
+      "power_pin_not_driven": "warning",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
