@@ -18,4 +18,6 @@
   (lib (name "DF11-16DP-2DSA(08)")(type "KiCad")(uri "${KIPRJMOD}/ul_DF11-16DP-2DSA-08-/KiCADv6/footprints.pretty/DF11-16DP-2DSA(08).pretty")(options "")(descr ""))
   (lib (name "LT8337JV#PBF")(type "KiCad")(uri "${KIPRJMOD}/ul_LT8337JV-PBF/KiCADv6/footprints.pretty/LT8337JV#PBF.pretty")(options "")(descr ""))
   (lib (name "EEHZK1E680P")(type "KiCad")(uri "${KIPRJMOD}/EEHZK1E680P/EEHZK1E680P.pretty")(options "")(descr ""))
+  (lib (name "DF11-6DP-2DS(24)")(type "KiCad")(uri "${KIPRJMOD}/DF11-6DP-2DS(24).pretty")(options "")(descr ""))
+  (lib (name "DF11-6DP-2DSA(24)")(type "KiCad")(uri "${KIPRJMOD}/DF11-6DP-2DSA(24).pretty")(options "")(descr ""))
 )

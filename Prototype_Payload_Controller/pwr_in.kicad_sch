@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "837cee75-2fa4-4e01-872e-9db0400b2946")
 	(paper "A5")
+	(title_block
+		(title "Power Input")
+	)
 	(lib_symbols
 		(symbol "DF51A-4DP-2DSA:DF51A-4DP-2DSA"
 			(exclude_from_sim no)

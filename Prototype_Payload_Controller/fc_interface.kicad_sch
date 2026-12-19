@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "a7dd8f4a-e235-44c4-a39e-b9ec63a59a77")
 	(paper "A5")
+	(title_block
+		(title "Flight Computer Interface")
+	)
 	(lib_symbols
 		(symbol "CADENCE:SN65C1168ERGYR"
 			(exclude_from_sim no)

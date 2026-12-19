@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "7d43b7ee-4305-4342-befe-57cdf05b09a2")
 	(paper "A2")
+	(title_block
+		(title "Microcontroller")
+	)
 	(lib_symbols
 		(symbol "Adafruit ItsyBitsy RP2040-eagle-import:SWITCH_TACT_SMT4.6X2.8"
 			(exclude_from_sim no)

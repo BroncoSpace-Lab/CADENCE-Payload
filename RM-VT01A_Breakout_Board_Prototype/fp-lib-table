@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "RM-VT01A")(type "KiCad")(uri "${KIPRJMOD}/footprints.pretty")(options "")(descr ""))
   (lib (name "PinHeader")(type "KiCad")(uri "${KIPRJMOD}/PinHeader.pretty")(options "")(descr ""))
+  (lib (name "DF11-6DP-2DSA(24)")(type "KiCad")(uri "${KIPRJMOD}/ul_DF11-6DP-2DSA-24-/KiCADv6/footprints.pretty/DF11-6DP-2DSA(24).pretty")(options "")(descr ""))
 )

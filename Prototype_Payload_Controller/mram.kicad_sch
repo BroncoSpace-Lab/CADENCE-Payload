@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "01c8ff79-d58f-4279-87a4-9c96d6e63366")
 	(paper "A4")
+	(title_block
+		(title "MRAM")
+	)
 	(lib_symbols
 		(symbol "Device:C_Small"
 			(pin_numbers

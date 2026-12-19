@@ -12,4 +12,6 @@
   (lib (name "2026-11-25_17-15-25")(type "KiCad")(uri "${KIPRJMOD}/ul_DF11-16DP-2DSA-08-/KiCADv6/2026-11-25_17-15-25.kicad_sym")(options "")(descr ""))
   (lib (name "2026-11-25_19-34-22")(type "KiCad")(uri "${KIPRJMOD}/ul_LT8337JV-PBF/KiCADv6/2026-11-25_19-34-22.kicad_sym")(options "")(descr ""))
   (lib (name "EEHZK1E680P")(type "KiCad")(uri "${KIPRJMOD}/EEHZK1E680P/EEHZK1E680P.kicad_sym")(options "")(descr ""))
+  (lib (name "2026-12-18_22-28-31")(type "KiCad")(uri "${KIPRJMOD}/ul_DF11-6DP-2DS-24-/KiCADv6/2026-12-18_22-28-31.kicad_sym")(options "")(descr ""))
+  (lib (name "2026-12-18_22-46-00")(type "KiCad")(uri "${KIPRJMOD}/ul_DF11-6DP-2DSA-24-/KiCADv6/2026-12-18_22-46-00.kicad_sym")(options "")(descr ""))
 )

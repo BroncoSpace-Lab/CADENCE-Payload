@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "eef57f00-4ead-4f66-bf09-c59be3d9dfcd")
 	(paper "A3")
+	(title_block
+		(title "Power Tree")
+	)
 	(lib_symbols
 		(symbol "2026-11-25_19-34-22:LT8337JV-PBF"
 			(pin_names
